@@ -1,0 +1,64 @@
+html {
+    background-color: #FFFCF9;
+    font-family: 'Times New Roman', Times, serif;
+    color: #68451e;
+    text-align: center;
+}
+
+h1 {
+    font-size: 30pt;
+}
+
+h2 {
+    font-size: 25pt;
+}
+
+body {
+    font-size: 18pt;
+}
+
+li {
+    list-style: none;
+}
+
+p {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #68451e;
+    padding: 3rem 0 3rem 0;
+    color: white;
+    border-radius: 50%;
+}
+
+.overview {
+    padding: 5rem 2rem 3rem 2rem;
+}
+
+.prototypes {
+    background-color: #68451e;
+    color: white;
+    padding: 1rem 2rem 3rem 2rem;
+}
+
+.challenges {
+    padding: 1rem 2rem 3rem 2rem;
+}
+
+.AI {
+    padding: 1rem 2rem 3rem 2rem;
+    background-color: #68451e;
+    color: white;
+}
+
+.learned {
+    padding: 1rem 2rem 5rem 2rem;
+}
+
+footer {
+    background-color: #68451e;
+    color: white;
+    padding: 3rem 2rem 3rem 2rem;
+}
